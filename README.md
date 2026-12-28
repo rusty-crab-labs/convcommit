@@ -5,6 +5,7 @@
 [![crates.io](https://img.shields.io/crates/v/convcommit?style=flat-square)](https://crates.io/crates/convcommit)
 [![docs.rs](https://img.shields.io/docsrs/convcommit-core?style=flat-square&label=docs.rs)](https://docs.rs/convcommit-core)
 [![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](./LICENSE)
+[![Discord](https://img.shields.io/badge/chat-Discord-5865f2?style=flat-square&logo=discord&logoColor=white)](https://rustycrablabs.dev/discord)
 
 A self-contained, single-binary Rust CLI (~1 MB, ~500 KB gzipped), library, git hook,
 and GitHub Action for verifying
@@ -220,6 +221,15 @@ benchmarks:
 ```shell
 cargo bench --workspace --locked
 ```
+
+## Community
+
+- **Questions and help:** `#help` on the
+  [Rusty Crab Labs Discord](https://rustycrablabs.dev/discord).
+- **Ideas and longer discussions:**
+  [GitHub Discussions](https://github.com/rusty-crab-labs/convcommit/discussions).
+- **Bugs:** [GitHub issues](https://github.com/rusty-crab-labs/convcommit/issues).
+- **Security:** report privately, see [SECURITY.md](./SECURITY.md).
 
 ## License
 
