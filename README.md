@@ -2,6 +2,7 @@
 
 [![CI](https://img.shields.io/github/actions/workflow/status/rusty-crab-labs/convcommit/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/rusty-crab-labs/convcommit/actions/workflows/ci.yml)
 [![Coverage](https://img.shields.io/codecov/c/github/rusty-crab-labs/convcommit/main?style=flat-square)](https://codecov.io/gh/rusty-crab-labs/convcommit)
+[![Barnacle](https://api.barnacleci.dev/badge/rusty-crab-labs/convcommit.svg?style=flat-square)](https://app.barnacleci.dev/rusty-crab-labs/convcommit)
 [![crates.io](https://img.shields.io/crates/v/convcommit?style=flat-square)](https://crates.io/crates/convcommit)
 [![docs.rs](https://img.shields.io/docsrs/convcommit-core?style=flat-square&label=docs.rs)](https://docs.rs/convcommit-core)
 [![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](./LICENSE)
